@@ -1,0 +1,20 @@
+localRepositories:
+  docker-staging-local:
+    type: docker
+    repoLayout: simple-default
+  docker-release-local:
+    type: docker
+    repoLayout: simple-default
+remoteRepositories:
+  docker-ghcr:
+    type: docker
+    url: https://ghcr.io
+    repoLayout: simple-default
+    enableTokenAuthentication: true
+    missedRetrievalCachePeriodSecs: 5
+    retrievalCachePeriodSecs: 15
+virtualRepositories:
+  docker:
+    type: docker
+    repositories:
+      - docker-ghcr
