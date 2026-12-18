@@ -1,0 +1,14 @@
+{"health_url":"/health","service":"demo-app","version":"0.2.0"}
+ Image localhost:8081/docker-release-local/pipeline-lab:0.1.0 Pulling
+ Image localhost:8081/docker-release-local/pipeline-lab:0.1.0 Pulled
+ Container demo-app Recreate
+ Container demo-app Recreated
+ Container demo-app Starting
+ Container demo-app Started
+curl: (52) Empty reply from server
+{"status":"ok"}
+{"service":"demo-app","version":"0.1.0"}
+NAME       IMAGE                                                    STATUS
+demo-app   localhost:8081/docker-release-local/pipeline-lab:0.1.0   Up 1 second
+Deploy 0.1.0: 4 s
+{"service":"demo-app","version":"0.1.0"}

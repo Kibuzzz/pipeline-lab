@@ -1,0 +1,8 @@
+localhost:8081/docker-release-local/pipeline-lab:1.0.0
+NAME       IMAGE                                                    STATUS
+demo-app   localhost:8081/docker-release-local/pipeline-lab:1.0.0   Up 1 second
+{"status":"ok"}
+{"health_url":"/health","service":"demo-app","version":"1.0.0"}
+docker-ghcr-cache/kibuzzz/pipeline-lab/1.0.0/manifest.json
+docker-staging-local/pipeline-lab/1.0.0/manifest.json 75396b375564baf1e60839edb6c595623a0d384be4ee94113a6f7842d88979b8
+docker-release-local/pipeline-lab/1.0.0/manifest.json 75396b375564baf1e60839edb6c595623a0d384be4ee94113a6f7842d88979b8

@@ -1,0 +1,39 @@
+localhost:8081/docker/kibuzzz/pipeline-lab:1.0.0
+localhost:8081/docker-staging-local/pipeline-lab:1.0.0
+localhost:8081/docker-staging-local/pipeline-lab:1.0.0
+{'status': 'ok'} {'health_url': '/health', 'service': 'demo-app', 'version': '1.0.0'}
+16:54:46 [Warn] Server ID 'pipeline' (saved config): --password accepts only a reference token. Passwords and API keys are deprecated and will stop working on June 30th 2027. Use a reference token, or use --access-token.
+To fix it, run: jf config add pipeline --url http://localhost:8082/ --access-token <token> --overwrite
+16:54:46 [Info] Promoted image pipeline-lab to: docker-release-local repository.
+16:54:46 [Warn] Server ID 'pipeline' (saved config): --password accepts only a reference token. Passwords and API keys are deprecated and will stop working on June 30th 2027. Use a reference token, or use --access-token.
+To fix it, run: jf config add pipeline --url http://localhost:8082/ --access-token <token> --overwrite
+16:54:46 [Info] Searching artifacts...
+16:54:46 [Info] Found 11 artifacts.
+docker-release-local/pipeline-lab/1.0.0/sha256__bfbcbf1579205576792972995821c87c639cc43babf1b13d78c0086682ad75f9
+docker-release-local/pipeline-lab/1.0.0/sha256__f270eeb32512dcbd826cd444d61af2d160a54fbf1bec9e47cd5e7def57c5069f
+docker-release-local/pipeline-lab/1.0.0/sha256__5d64b5483cd9654d2376fb7c77059e999d6ec8aa4bfc817b530bab7ef59095d5
+docker-release-local/pipeline-lab/1.0.0/sha256__b73345823c8a0509d7f1456f9305c711f6b30ea6ee4187e8f7307f445c3dc238
+docker-release-local/pipeline-lab/1.0.0/sha256__40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+docker-release-local/pipeline-lab/1.0.0/sha256__30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6
+docker-release-local/pipeline-lab/1.0.0/sha256__286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233
+docker-release-local/pipeline-lab/1.0.0/sha256__e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+docker-release-local/pipeline-lab/1.0.0/manifest.json
+docker-release-local/pipeline-lab/1.0.0/sha256__8c5d59cc7464bd3abc0c483d4db60b7dac833fa5cf509e1704f65d3de448ffb7
+docker-release-local/pipeline-lab/1.0.0/sha256__4eca68aa1ca00e9f8953d28534fb33976ad752ad024a061bde36b0d821ff3ebc
+localhost:8081/docker-release-local/pipeline-lab:1.0.0
+localhost:8081/docker/kibuzzz/pipeline-lab:1.0.0 sha256:75396b375564baf1e60839edb6c595623a0d384be4ee94113a6f7842d88979b8
+localhost:8081/docker-staging-local/pipeline-lab:1.0.0 sha256:75396b375564baf1e60839edb6c595623a0d384be4ee94113a6f7842d88979b8
+localhost:8081/docker-release-local/pipeline-lab:1.0.0 sha256:75396b375564baf1e60839edb6c595623a0d384be4ee94113a6f7842d88979b8
+ Image localhost:8081/docker-release-local/pipeline-lab:1.0.0 Pulling
+ Image localhost:8081/docker-release-local/pipeline-lab:1.0.0 Pulled
+ Container demo-app Recreate
+ Container demo-app Recreated
+ Container demo-app Starting
+ Container demo-app Started
+curl: (52) Empty reply from server
+{"status":"ok"}
+{"health_url":"/health","service":"demo-app","version":"1.0.0"}
+NAME       IMAGE                                                    STATUS
+demo-app   localhost:8081/docker-release-local/pipeline-lab:1.0.0   Up 1 second
+Deploy 1.0.0: 4 s
+Tag to deploy: 112 s
