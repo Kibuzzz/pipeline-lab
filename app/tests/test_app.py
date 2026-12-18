@@ -14,6 +14,7 @@ def test_index_returns_200():
 def test_index_contains_version():
     payload = client().get("/").get_json()
     assert payload["service"] == "demo-app"
+    assert payload["health_url"] == "/health"
     assert "version" in payload
 
 
