@@ -12,3 +12,10 @@ ruff check app
 pytest app/tests -v
 python -m flask --app app/app.py run --port 8000
 ```
+
+Проверка локального сервера в другом терминале
+
+```bash
+curl -fsS localhost:8000/health
+curl -fsS localhost:8000/
+```
