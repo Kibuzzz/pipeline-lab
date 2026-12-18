@@ -1,7 +1,7 @@
 name: pipeline-deploy
 services:
   app:
-    image: localhost:8081/docker-release-local/pipeline-lab:${APP_VERSION:-1.0.0}
+    image: localhost:8081/docker-release-local/pipeline-lab:${APP_VERSION:-1.0.1}
     platform: linux/amd64
     container_name: demo-app
     ports:
