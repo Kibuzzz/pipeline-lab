@@ -1,5 +1,10 @@
 FROM python:3.12-slim
 
+RUN apt-get update \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y --only-upgrade --no-install-recommends \
+       libc-bin libc6 libssl3t64 libzstd1 login.defs openssl openssl-provider-legacy passwd \
+    && rm -rf /var/lib/apt/lists/*
+
 WORKDIR /app
 
 COPY requirements.txt .
