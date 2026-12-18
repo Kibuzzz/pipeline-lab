@@ -17,3 +17,13 @@ jobs:
       - run: pip install -r app/requirements-dev.txt
       - run: ruff check app
       - run: pytest app/tests -v
+
+  docker:
+    needs: lint-test
+    runs-on: ubuntu-latest
+    env:
+      IMAGE: ghcr.io/kibuzzz/pipeline-lab
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build --build-arg APP_VERSION=${{ github.sha }} -t "$IMAGE:${{ github.sha }}" app
